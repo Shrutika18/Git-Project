@@ -1,1 +1,3 @@
-My Git Practical Project
+Feature development
+Git reset practice
+Cherry pick practice
